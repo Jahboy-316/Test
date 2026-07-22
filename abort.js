@@ -16,8 +16,8 @@ async function loadPosts() {
 
     }
     catch(error){
-        if(error === "AbortError"){
-            console.log("Request was cnacelled")
+        if(error.name === "AbortError"){
+            console.log("Request was cancelled")
         }
         else{console.log(error.message)}
 
